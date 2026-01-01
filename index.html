@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday hai aaj toh</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Sakura Container -->
+    <div id="sakura-container"></div>
+
+    <!-- Music Player -->
+    <div id="music-player">
+        <button id="play-pause-btn" class="kawaii-btn">🎵 Play Music</button>
+        <audio id="bgm" loop>
+            <source src="https://stream.zeno.fm/0r0xa792kwzuv" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <!-- Section 1: Intro (Press Start) -->
+    <section id="intro-start" class="section fullscreen-bg cream-bg">
+        <button id="start-btn" class="press-start-btn">Press Start to Begin Episode 20 ▶</button>
+    </section>
+
+    <!-- Section 1.5: Sky Reveal -->
+    <section id="intro-sky" class="section fullscreen-bg hidden"
+        style="background-image: url('assets/sky_background.png');">
+        <div class="sky-content fade-in">
+            <h1 class="sky-title">The Most Special Day<br>for the<br>Most Special Person</h1>
+        </div>
+        <button id="next-to-cake" class="kawaii-btn bottom-btn fade-in delay-2s">Continue ⬇</button>
+    </section>
+
+    <!-- Section 2: Birthday Ceremony -->
+    <section id="ceremony" class="section hidden">
+        <div class="cake-container">
+            <div class="cake-wrapper">
+                <img src="assets/cake.png" alt="Birthday Cake" id="cake-img">
+                <div id="flames-container">
+                    <div class="flame" style="left: 20%;"></div>
+                    <div class="flame" style="left: 35%;"></div>
+                    <div class="flame" style="left: 50%;"></div>
+                    <div class="flame" style="left: 65%;"></div>
+                    <div class="flame" style="left: 80%;"></div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="wish-btn" class="kawaii-btn glow">Make a Wish ✨</button>
+                <button id="cut-btn" class="kawaii-btn hidden">Cut the Cake 🎂</button>
+                <div id="enjoy-msg" class="hidden bounce-in">
+                    <h2>Enjoy Your Day! 🎉</h2>
+                    <br>
+                    <button id="next-to-gacha" class="kawaii-btn">Claim Rewards 🎁</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Gacha Rewards -->
+    <section id="gacha" class="section hidden">
+        <h2>Claim Your Special Birthday Buffs 💎</h2>
+        <div class="cards-container">
+            <!-- Card 1 -->
+            <div class="card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <span>?</span>
+                    </div>
+                    <div class="card-back">
+                        <h3>The Watchlist 📺</h3>
+                        <p>Kya hi gift legi chodh</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <span>?</span>
+                    </div>
+                    <div class="card-back">
+                        <h3>The Otaku ⛩️</h3>
+                        <p>Chl le hi le tu bhi kya yaad rkhegi</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <span>?</span>
+                    </div>
+                    <div class="card-back">
+                        <h3>The Creator 🎨</h3>
+                        <p>Jb bhi edit krwani ho toh bta dijiyega</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button id="next-to-note" class="kawaii-btn margin-top">Read Note 💌</button>
+    </section>
+
+    <!-- Section 4: Best Friend Note -->
+    <section id="note" class="section hidden">
+        <div class="note-layout">
+            <div class="lofi-visual fade-in-left">
+                <img src="assets/lofi_girl.png" alt="Lo-fi Girl" class="rounded-img">
+            </div>
+            <div class="glass-card fade-in-right">
+                <h2>To My fictional paglu friend</h2>
+                <p class="handwritten">
+                    Happy Birthday! 🌸<br><br>
+                    Welcome to your main character era! I hope this year brings you very much joy.
+                    Thank you for being my friend, my therapist etc etc.<br><br>
+                </p>
+                <p class="handwritten align-right">- aapka youtuber mitr </p>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
